@@ -123,3 +123,7 @@ Those are different claims. A keyword rule that looks for “resistant” does w
 - **Sample the test set independently of any system in the comparison,** and score every system on the same rows.
 - **Report F1 for each class.** With accuracy alone, I would have called this a tie.
 - **Version the evaluation labels.** Storing identifiers and labels without the text would have avoided losing them.
+
+## License
+
+© 2026 Anirudh Bharadwaj Ramesh. The text and chart are licensed under [CC BY 4.0](LICENSE). You can share and adapt them if you give credit.
